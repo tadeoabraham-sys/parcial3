@@ -6,7 +6,7 @@ int main (void){
    int i=0;
    printf("igresa texto:");
    fgets(a,100,stdin);
-    for(;1;i++){
+    for(;i<100;i++){
         if(a[i]>='a' && a[i]<='z'){
             a[i]=a[i]-32;
         }
