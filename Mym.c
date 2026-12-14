@@ -6,7 +6,7 @@ int main (void){
    int i=0;
    printf("igresa texto en minusculas:");
    fgets(a,100,stdin);
-    for(;a[100]>'/0';i++){
+    for(;a[i]!='\0';i++){
         if(a[i]>='a' && a[i]<='z'){
             a[i]=a[i]-32;
         }
