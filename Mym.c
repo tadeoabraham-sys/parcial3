@@ -11,7 +11,7 @@ int main (void){
             a[i]=a[i]-32;
         }
     }
-    for(i=0;i<10;i++){
+    for(i=0;1;i++){
         printf("%c",a[i]);
     }
    return 0;
