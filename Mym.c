@@ -4,7 +4,7 @@
 int main (void){
    char a[100];
    int i=0;
-   printf("igresa texto:");
+   printf("igresa texto en minusculas:");
    fgets(a,100,stdin);
     for(;i<100;i++){
         if(a[i]>='a' && a[i]<='z'){
